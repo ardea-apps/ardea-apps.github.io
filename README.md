@@ -1,6 +1,6 @@
-# Ardea Apps hub
+# Apps.garcez.net hub
 
-Landing page for the Ardea Apps tools, served by GitHub Pages at
+Landing page for the Apps.garcez.net tools, served by GitHub Pages at
 https://apps.garcez.net/.
 
 ## What's here
@@ -28,4 +28,4 @@ The full procedure for creating, deploying and retiring apps is in the
 ## Current cards
 
 Kegel timer, Continence tracker, East River passage planner, HarborPress
-publisher and Launch scheduler (see `index.html` for the source of truth).
+publisher, Launch scheduler and Injection tracker (see `index.html` for the source of truth).
