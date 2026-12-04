@@ -27,5 +27,5 @@ The full procedure for creating, deploying and retiring apps is in the
 
 ## Current cards
 
-Kegel timer, Continence tracker, East River passage planner, HarborPress
-publisher, Launch scheduler and Injection tracker (see `index.html` for the source of truth).
+Kegel Timer, Continence tracker, East River Passage Planner, HarborPress
+Publisher, Launch Scheduler and Injection Tracker (see `index.html` for the source of truth).
